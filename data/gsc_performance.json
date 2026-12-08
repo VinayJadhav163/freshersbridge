@@ -1,27 +1,13 @@
 {
   "site_url": "https://www.freshersbridge.in/",
-  "period": "2026-11-01 to 2026-11-29",
-  "generated_at": "2026-12-01 22:44:51 UTC",
+  "period": "2026-11-08 to 2026-12-06",
+  "generated_at": "2026-12-08 15:35:42 UTC",
   "total_queries_tracked": 500,
-  "total_clicks": 483,
-  "total_impressions": 3472,
-  "avg_ctr_percent": 13.91,
-  "avg_position": 6.2,
+  "total_clicks": 358,
+  "total_impressions": 2669,
+  "avg_ctr_percent": 13.41,
+  "avg_position": 7.2,
   "top_queries_by_clicks": [
-    {
-      "query": "data engineer fresher jobs",
-      "clicks": 7,
-      "impressions": 62,
-      "ctr": 11.29,
-      "position": 4.5
-    },
-    {
-      "query": "data engineer fresher jobs in india",
-      "clicks": 6,
-      "impressions": 18,
-      "ctr": 33.33,
-      "position": 2.7
-    },
     {
       "query": "entry level embedded jobs for freshers",
       "clicks": 6,
@@ -32,16 +18,16 @@
     {
       "query": "fresher java developer jobs in pune",
       "clicks": 6,
-      "impressions": 17,
-      "ctr": 35.29,
-      "position": 3.9
+      "impressions": 13,
+      "ctr": 46.15,
+      "position": 4.8
     },
     {
       "query": "btech ece jobs for freshers",
       "clicks": 5,
-      "impressions": 11,
-      "ctr": 45.45,
-      "position": 2.9
+      "impressions": 6,
+      "ctr": 83.33,
+      "position": 1
     },
     {
       "query": "cargill software engineer intern",
@@ -52,37 +38,23 @@
     },
     {
       "query": "java developer jobs in pune for freshers",
-      "clicks": 5,
-      "impressions": 35,
-      "ctr": 14.29,
-      "position": 9.8
-    },
-    {
-      "query": "python developer fresher jobs in chennai",
       "clicks": 4,
-      "impressions": 21,
-      "ctr": 19.05,
-      "position": 11.3
+      "impressions": 32,
+      "ctr": 12.5,
+      "position": 10.0
     },
     {
       "query": "software developer jobs",
       "clicks": 4,
-      "impressions": 14,
-      "ctr": 28.57,
-      "position": 8.6
+      "impressions": 13,
+      "ctr": 30.77,
+      "position": 8.4
     },
     {
       "query": "software engineer fresher jobs",
       "clicks": 4,
-      "impressions": 10,
-      "ctr": 40.0,
-      "position": 4.7
-    },
-    {
-      "query": "associate software engineer",
-      "clicks": 3,
-      "impressions": 144,
-      "ctr": 2.08,
+      "impressions": 9,
+      "ctr": 44.44,
       "position": 4.9
     },
     {
@@ -97,21 +69,7 @@
       "clicks": 3,
       "impressions": 25,
       "ctr": 12.0,
-      "position": 6.1
-    },
-    {
-      "query": "coinswitch engineering intern",
-      "clicks": 3,
-      "impressions": 7,
-      "ctr": 42.86,
-      "position": 2.9
-    },
-    {
-      "query": "data engineer jobs fresher",
-      "clicks": 3,
-      "impressions": 11,
-      "ctr": 27.27,
-      "position": 4.2
+      "position": 6.6
     },
     {
       "query": "entry level fresher jobs",
@@ -119,13 +77,6 @@
       "impressions": 5,
       "ctr": 60.0,
       "position": 1.8
-    },
-    {
-      "query": "entry level software engineer jobs bangalore",
-      "clicks": 3,
-      "impressions": 7,
-      "ctr": 42.86,
-      "position": 4.4
     },
     {
       "query": "frontend developer jobs in india in the last 3 days",
@@ -137,57 +88,82 @@
     {
       "query": "full stack developer fresher jobs",
       "clicks": 3,
-      "impressions": 17,
-      "ctr": 17.65,
-      "position": 5.9
+      "impressions": 15,
+      "ctr": 20.0,
+      "position": 5.5
     },
     {
-      "query": "harmonic associate software engineer",
+      "query": "junior data scientist jobs in chennai",
       "clicks": 3,
-      "impressions": 36,
-      "ctr": 8.33,
-      "position": 3.2
+      "impressions": 13,
+      "ctr": 23.08,
+      "position": 1.9
+    },
+    {
+      "query": "mainframe jobs in bangalore",
+      "clicks": 3,
+      "impressions": 18,
+      "ctr": 16.67,
+      "position": 8.2
+    },
+    {
+      "query": "python developer fresher jobs in chennai",
+      "clicks": 3,
+      "impressions": 16,
+      "ctr": 18.75,
+      "position": 12.4
+    },
+    {
+      "query": "wells fargo internship",
+      "clicks": 3,
+      "impressions": 7,
+      "ctr": 42.86,
+      "position": 11.4
+    },
+    {
+      "query": "2026",
+      "clicks": 2,
+      "impressions": 5,
+      "ctr": 40.0,
+      "position": 4.4
+    },
+    {
+      "query": "associate software engineer",
+      "clicks": 2,
+      "impressions": 141,
+      "ctr": 1.42,
+      "position": 4.9
+    },
+    {
+      "query": "b tech jobs for freshers in bangalore",
+      "clicks": 2,
+      "impressions": 7,
+      "ctr": 28.57,
+      "position": 3.7
+    },
+    {
+      "query": "coinswitch engineering intern",
+      "clicks": 2,
+      "impressions": 5,
+      "ctr": 40.0,
+      "position": 2.6
     }
   ],
   "striking_distance_opportunities": [
     {
-      "query": "ril get 2027",
-      "clicks": 2,
-      "impressions": 164,
-      "ctr": 1.22,
-      "position": 6.0,
-      "optimization_action": "Target in H2/H3 heading + Title tag booster to push into Top 3"
-    },
-    {
       "query": "associate software engineer",
-      "clicks": 3,
-      "impressions": 144,
-      "ctr": 2.08,
+      "clicks": 2,
+      "impressions": 141,
+      "ctr": 1.42,
       "position": 4.9,
       "optimization_action": "Target in H2/H3 heading + Title tag booster to push into Top 3"
     },
     {
-      "query": "bca internship",
-      "clicks": 2,
-      "impressions": 103,
-      "ctr": 1.94,
-      "position": 6.6,
-      "optimization_action": "Target in H2/H3 heading + Title tag booster to push into Top 3"
-    },
-    {
-      "query": "startups in bangalore hiring freshers 2026",
-      "clicks": 2,
-      "impressions": 102,
-      "ctr": 1.96,
-      "position": 4.6,
-      "optimization_action": "Target in H2/H3 heading + Title tag booster to push into Top 3"
-    },
-    {
-      "query": "evonexis internship",
+      "query": "ril get 2027",
       "clicks": 1,
-      "impressions": 94,
-      "ctr": 1.06,
-      "position": 9.2,
+      "impressions": 141,
+      "ctr": 0.71,
+      "position": 5.9,
       "optimization_action": "Target in H2/H3 heading + Title tag booster to push into Top 3"
     },
     {
@@ -199,19 +175,11 @@
       "optimization_action": "Target in H2/H3 heading + Title tag booster to push into Top 3"
     },
     {
-      "query": "internships for freshers",
+      "query": "bca internship",
       "clicks": 1,
-      "impressions": 76,
-      "ctr": 1.32,
-      "position": 4.3,
-      "optimization_action": "Target in H2/H3 heading + Title tag booster to push into Top 3"
-    },
-    {
-      "query": "data engineer fresher jobs",
-      "clicks": 7,
-      "impressions": 62,
-      "ctr": 11.29,
-      "position": 4.5,
+      "impressions": 81,
+      "ctr": 1.23,
+      "position": 6.8,
       "optimization_action": "Target in H2/H3 heading + Title tag booster to push into Top 3"
     },
     {
@@ -223,11 +191,11 @@
       "optimization_action": "Target in H2/H3 heading + Title tag booster to push into Top 3"
     },
     {
-      "query": "off campus drive 2026 for freshers",
-      "clicks": 2,
-      "impressions": 44,
-      "ctr": 4.55,
-      "position": 5.4,
+      "query": "startups in bangalore hiring freshers 2026",
+      "clicks": 1,
+      "impressions": 49,
+      "ctr": 2.04,
+      "position": 4.9,
       "optimization_action": "Target in H2/H3 heading + Title tag booster to push into Top 3"
     },
     {
@@ -239,27 +207,19 @@
       "optimization_action": "Target in H2/H3 heading + Title tag booster to push into Top 3"
     },
     {
-      "query": "genesis web developer job",
-      "clicks": 2,
-      "impressions": 42,
-      "ctr": 4.76,
-      "position": 7.1,
+      "query": "ai full stack developer optum",
+      "clicks": 0,
+      "impressions": 37,
+      "ctr": 0,
+      "position": 9.1,
       "optimization_action": "Target in H2/H3 heading + Title tag booster to push into Top 3"
     },
     {
       "query": "internships for college students",
       "clicks": 1,
-      "impressions": 40,
-      "ctr": 2.5,
-      "position": 6.6,
-      "optimization_action": "Target in H2/H3 heading + Title tag booster to push into Top 3"
-    },
-    {
-      "query": "java developer jobs in pune for freshers",
-      "clicks": 5,
       "impressions": 35,
-      "ctr": 14.29,
-      "position": 9.8,
+      "ctr": 2.86,
+      "position": 5.7,
       "optimization_action": "Target in H2/H3 heading + Title tag booster to push into Top 3"
     },
     {
@@ -271,19 +231,19 @@
       "optimization_action": "Target in H2/H3 heading + Title tag booster to push into Top 3"
     },
     {
-      "query": "java developer fresher jobs in pune",
-      "clicks": 3,
-      "impressions": 33,
-      "ctr": 9.09,
+      "query": "off campus drive 2026 for freshers",
+      "clicks": 1,
+      "impressions": 34,
+      "ctr": 2.94,
       "position": 5.7,
       "optimization_action": "Target in H2/H3 heading + Title tag booster to push into Top 3"
     },
     {
-      "query": "freshers hiring 2026 batch",
-      "clicks": 2,
-      "impressions": 30,
-      "ctr": 6.67,
-      "position": 5.5,
+      "query": "java developer jobs in pune for freshers",
+      "clicks": 4,
+      "impressions": 32,
+      "ctr": 12.5,
+      "position": 10.0,
       "optimization_action": "Target in H2/H3 heading + Title tag booster to push into Top 3"
     },
     {
@@ -295,19 +255,11 @@
       "optimization_action": "Target in H2/H3 heading + Title tag booster to push into Top 3"
     },
     {
-      "query": "infosys sp dse exam pattern 2026",
-      "clicks": 1,
-      "impressions": 27,
-      "ctr": 3.7,
-      "position": 8.8,
-      "optimization_action": "Target in H2/H3 heading + Title tag booster to push into Top 3"
-    },
-    {
-      "query": "reliance internship 2027",
-      "clicks": 1,
-      "impressions": 26,
-      "ctr": 3.85,
-      "position": 5.3,
+      "query": "data engineer fresher jobs",
+      "clicks": 2,
+      "impressions": 28,
+      "ctr": 7.14,
+      "position": 4.8,
       "optimization_action": "Target in H2/H3 heading + Title tag booster to push into Top 3"
     },
     {
@@ -315,7 +267,7 @@
       "clicks": 3,
       "impressions": 25,
       "ctr": 12.0,
-      "position": 6.1,
+      "position": 6.6,
       "optimization_action": "Target in H2/H3 heading + Title tag booster to push into Top 3"
     },
     {
@@ -327,38 +279,79 @@
       "optimization_action": "Target in H2/H3 heading + Title tag booster to push into Top 3"
     },
     {
-      "query": "2026 batch hiring",
+      "query": "freshers hiring 2026 batch",
+      "clicks": 2,
+      "impressions": 22,
+      "ctr": 9.09,
+      "position": 5.7,
+      "optimization_action": "Target in H2/H3 heading + Title tag booster to push into Top 3"
+    },
+    {
+      "query": "infosys sp dse exam pattern 2026",
       "clicks": 1,
-      "impressions": 23,
-      "ctr": 4.35,
-      "position": 4.4,
+      "impressions": 22,
+      "ctr": 4.55,
+      "position": 9.5,
+      "optimization_action": "Target in H2/H3 heading + Title tag booster to push into Top 3"
+    },
+    {
+      "query": "startups hiring freshers",
+      "clicks": 1,
+      "impressions": 22,
+      "ctr": 4.55,
+      "position": 5.4,
+      "optimization_action": "Target in H2/H3 heading + Title tag booster to push into Top 3"
+    },
+    {
+      "query": "ai agent developer internship",
+      "clicks": 0,
+      "impressions": 22,
+      "ctr": 0,
+      "position": 4.6,
+      "optimization_action": "Target in H2/H3 heading + Title tag booster to push into Top 3"
+    },
+    {
+      "query": "reliance internship 2027",
+      "clicks": 1,
+      "impressions": 21,
+      "ctr": 4.76,
+      "position": 5.3,
       "optimization_action": "Target in H2/H3 heading + Title tag booster to push into Top 3"
     },
     {
       "query": "frontend developer jobs",
       "clicks": 2,
-      "impressions": 22,
-      "ctr": 9.09,
-      "position": 5.1,
+      "impressions": 20,
+      "ctr": 10.0,
+      "position": 5.5,
       "optimization_action": "Target in H2/H3 heading + Title tag booster to push into Top 3"
     },
     {
-      "query": "off campus internship",
-      "clicks": 2,
-      "impressions": 22,
-      "ctr": 9.09,
-      "position": 4.6,
+      "query": "marisree technologies",
+      "clicks": 1,
+      "impressions": 19,
+      "ctr": 5.26,
+      "position": 8.1,
+      "optimization_action": "Target in H2/H3 heading + Title tag booster to push into Top 3"
+    },
+    {
+      "query": "mainframe jobs in bangalore",
+      "clicks": 3,
+      "impressions": 18,
+      "ctr": 16.67,
+      "position": 8.2,
+      "optimization_action": "Target in H2/H3 heading + Title tag booster to push into Top 3"
+    },
+    {
+      "query": "app tester jobs",
+      "clicks": 0,
+      "impressions": 18,
+      "ctr": 0,
+      "position": 15.6,
       "optimization_action": "Target in H2/H3 heading + Title tag booster to push into Top 3"
     }
   ],
   "top_pages": [
-    {
-      "url": "https://www.freshersbridge.in/jobs/java-developer-immediate-joiner-mahir",
-      "clicks": 123,
-      "impressions": 961,
-      "ctr": 12.8,
-      "position": 6.1
-    },
     {
       "url": "https://www.freshersbridge.in/jobs/web-developer-part-time-remote-shyam-co",
       "clicks": 84,
@@ -367,53 +360,18 @@
       "position": 5.8
     },
     {
-      "url": "https://www.freshersbridge.in/jobs/hiring-freshers-ai-embedded-engineers-btechmtech-ece-immediate-ami-technologies",
-      "clicks": 57,
-      "impressions": 661,
-      "ctr": 8.62,
-      "position": 4.4
-    },
-    {
-      "url": "https://www.freshersbridge.in/jobs/data-engineer-12-cummins-india",
-      "clicks": 56,
-      "impressions": 408,
-      "ctr": 13.73,
-      "position": 4.1
-    },
-    {
-      "url": "https://www.freshersbridge.in/jobs/junior-java-developer-dglide",
-      "clicks": 55,
-      "impressions": 438,
-      "ctr": 12.56,
+      "url": "https://www.freshersbridge.in/jobs/java-developer-immediate-joiner-mahir",
+      "clicks": 73,
+      "impressions": 622,
+      "ctr": 11.74,
       "position": 5.9
     },
     {
-      "url": "https://www.freshersbridge.in/jobs/intern-software-developer-python-full-stack-airbus",
-      "clicks": 44,
-      "impressions": 430,
-      "ctr": 10.23,
-      "position": 6.4
-    },
-    {
-      "url": "https://www.freshersbridge.in/jobs/software-engineer-full-stack-natwest-group",
+      "url": "https://www.freshersbridge.in/jobs/junior-java-developer-dglide",
       "clicks": 41,
-      "impressions": 364,
-      "ctr": 11.26,
+      "impressions": 347,
+      "ctr": 11.82,
       "position": 6.4
-    },
-    {
-      "url": "https://www.freshersbridge.in/jobs/software-engineer-1-java-freshers-only-20262027-batch-maketop-technologies",
-      "clicks": 32,
-      "impressions": 445,
-      "ctr": 7.19,
-      "position": 5.8
-    },
-    {
-      "url": "https://www.freshersbridge.in/jobs/junior-data-scientist-internship-gradtwin-services-opc-private-limited",
-      "clicks": 31,
-      "impressions": 504,
-      "ctr": 6.15,
-      "position": 5.4
     },
     {
       "url": "https://www.freshersbridge.in/jobs/full-stack-development-internship-skypark-itech",
@@ -423,24 +381,17 @@
       "position": 6.6
     },
     {
-      "url": "https://www.freshersbridge.in/jobs/reliance-industries-limited-graduate-engineer-trainee-get-all-india-hiring-2027-reliance-industries-limited-ril",
+      "url": "https://www.freshersbridge.in/jobs/intern-software-developer-python-full-stack-airbus",
       "clicks": 30,
-      "impressions": 1003,
-      "ctr": 2.99,
-      "position": 6.3
+      "impressions": 306,
+      "ctr": 9.8,
+      "position": 6.6
     },
     {
       "url": "https://www.freshersbridge.in/jobs/software-engineer-intern-cargill",
       "clicks": 27,
       "impressions": 296,
       "ctr": 9.12,
-      "position": 6.1
-    },
-    {
-      "url": "https://www.freshersbridge.in/jobs/associate-sw-development-engineer-harmonic",
-      "clicks": 26,
-      "impressions": 466,
-      "ctr": 5.58,
       "position": 6.1
     },
     {
@@ -451,11 +402,60 @@
       "position": 7.2
     },
     {
-      "url": "https://www.freshersbridge.in/jobs/junior-software-engineer-php-hanatech-solutions-pvt-ltd",
+      "url": "https://www.freshersbridge.in/jobs/hiring-freshers-ai-embedded-engineers-btechmtech-ece-immediate-ami-technologies",
+      "clicks": 26,
+      "impressions": 303,
+      "ctr": 8.58,
+      "position": 4.1
+    },
+    {
+      "url": "https://www.freshersbridge.in/jobs/reliance-industries-limited-graduate-engineer-trainee-get-all-india-hiring-2027-reliance-industries-limited-ril",
+      "clicks": 25,
+      "impressions": 747,
+      "ctr": 3.35,
+      "position": 6.2
+    },
+    {
+      "url": "https://www.freshersbridge.in/jobs/data-engineer-12-cummins-india",
+      "clicks": 24,
+      "impressions": 187,
+      "ctr": 12.83,
+      "position": 4.0
+    },
+    {
+      "url": "https://www.freshersbridge.in/jobs/junior-data-scientist-internship-gradtwin-services-opc-private-limited",
       "clicks": 22,
-      "impressions": 313,
-      "ctr": 7.03,
-      "position": 6.3
+      "impressions": 380,
+      "ctr": 5.79,
+      "position": 5.7
+    },
+    {
+      "url": "https://www.freshersbridge.in/jobs/software-developer-innovalq-technologies",
+      "clicks": 20,
+      "impressions": 219,
+      "ctr": 9.13,
+      "position": 4.9
+    },
+    {
+      "url": "https://www.freshersbridge.in/jobs/embedded-systems-internship-gateway-software-solutions",
+      "clicks": 18,
+      "impressions": 164,
+      "ctr": 10.98,
+      "position": 6.2
+    },
+    {
+      "url": "https://www.freshersbridge.in/jobs/2027-technology-program-intern-wells-fargo",
+      "clicks": 17,
+      "impressions": 237,
+      "ctr": 7.17,
+      "position": 6.7
+    },
+    {
+      "url": "https://www.freshersbridge.in/jobs/software-engineer-1-java-freshers-only-20262027-batch-maketop-technologies",
+      "clicks": 17,
+      "impressions": 234,
+      "ctr": 7.26,
+      "position": 5.8
     }
   ]
 }
