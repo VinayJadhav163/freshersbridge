@@ -222,7 +222,7 @@ export default async function JobsPage({ searchParams }: JobsPageProps) {
               </p>
               <Link
                 href="/jobs"
-                prefetch={true}
+                prefetch={false}
                 className="inline-flex items-center justify-center rounded-lg bg-indigo-600 px-4 py-2 text-xs font-bold text-white hover:bg-indigo-500 transition-all"
               >
                 Reset Filters

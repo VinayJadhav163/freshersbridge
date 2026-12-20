@@ -9,24 +9,17 @@ export default function robots(): MetadataRoute.Robots {
         disallow: [
           '/nandini',
           '/admin',
-          '/api/admin/',
-          '/api/og/',
+          '/api/',
           '/*?*q=',
           '/*?*location=',
           '/*?*eligibility=',
+          '/*?*featured=',
+          '/*?*from=',
         ],
       },
-      // Explicitly allow AI Search Engines & RAG Crawlers for GEO / AEO
+      // Allow search & Google crawlers on canonical content while protecting filtered query URLs
       {
-        userAgent: [
-          'GPTBot',
-          'ChatGPT-User',
-          'PerplexityBot',
-          'ClaudeBot',
-          'Google-Extended',
-          'Googlebot',
-          'Bingbot',
-        ],
+        userAgent: ['Googlebot', 'Bingbot', 'Google-Extended'],
         allow: [
           '/',
           '/jobs',
@@ -40,9 +33,28 @@ export default function robots(): MetadataRoute.Robots {
           '/career-tools',
         ],
         disallow: [
+          '/nandini',
           '/admin',
-          '/api/admin/',
+          '/api/',
+          '/*?*q=',
+          '/*?*location=',
+          '/*?*eligibility=',
+          '/*?*featured=',
+          '/*?*from=',
         ],
+      },
+      // Block high-volume non-revenue scrapers & aggressive AI crawlers from exhausting free hosting limits
+      {
+        userAgent: [
+          'GPTBot',
+          'ChatGPT-User',
+          'ClaudeBot',
+          'PerplexityBot',
+          'Bytespider',
+          'CCBot',
+          'Amazonbot',
+        ],
+        disallow: '/',
       },
     ],
     sitemap: 'https://freshersbridge.in/sitemap.xml',

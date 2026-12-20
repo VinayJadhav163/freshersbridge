@@ -1,6 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { supabase } from '@/lib/supabase';
-import { clearDataCache } from '@/lib/dataCache';
 
 export async function POST(req: NextRequest) {
   try {
@@ -22,9 +21,6 @@ export async function POST(req: NextRequest) {
         .from('jobs')
         .update({ views_count: nextViews })
         .eq('id', jobId);
-
-      // Invalidate memory cache so SSR queries immediately reflect new view count
-      clearDataCache('job:');
     }
 
     return NextResponse.json({ success: true });

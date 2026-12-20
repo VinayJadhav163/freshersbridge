@@ -219,7 +219,7 @@ export default async function InternshipsPage({ searchParams }: InternshipsPageP
               </p>
               <Link
                 href="/internships"
-                prefetch={true}
+                prefetch={false}
                 className="inline-flex items-center justify-center rounded-lg bg-emerald-600 px-4 py-2 text-xs font-bold text-white hover:bg-emerald-500 transition-all"
               >
                 Reset Filters

@@ -936,7 +936,7 @@ export default async function JobDetailsPage({ params }: Props) {
               </p>
               <Link
                 href={`/companies/${matchedCompany.slug}`}
-                prefetch={true}
+                prefetch={false}
                 className="w-full inline-flex items-center justify-center gap-1.5 py-2 px-3 rounded-lg bg-[#275df5] hover:bg-[#1f4cd0] text-white font-bold text-xs transition-all shadow-2xs"
               >
                 <span>View {matchedCompany.shortName} Guide &amp; Jobs</span>
@@ -998,7 +998,7 @@ export default async function JobDetailsPage({ params }: Props) {
                 </h3>
                 <Link
                   href={isInternship ? "/internships" : "/jobs"}
-                  prefetch={true}
+                  prefetch={false}
                   className="text-xs font-semibold text-indigo-600 hover:underline shrink-0 whitespace-nowrap"
                 >
                   View all

@@ -92,7 +92,7 @@ export default function JobCard({ job, fromCompany }: JobCardProps) {
       className="relative flex flex-col justify-between overflow-hidden rounded-[16px] border border-[#e7e7f1] dark:border-slate-800 bg-card p-3.5 sm:p-4 max-w-xl w-full h-full transition-all duration-300 hover:-translate-y-0.5 hover:border-[#275df5]/40 shadow-[0px_4px_10px_rgba(30,10,58,0.04)] hover:shadow-[0px_6px_20px_rgba(30,10,58,0.08)] group cursor-pointer"
     >
       {/* Whole Card Clickable Link Overlay */}
-      <Link href={detailUrl} className="absolute inset-0 z-0" aria-label={job.title} />
+      <Link href={detailUrl} prefetch={false} className="absolute inset-0 z-0" aria-label={job.title} />
 
       <div className="space-y-2.5 relative z-10 pointer-events-none">
         {/* Header Row: Title & Company vs Logo */}

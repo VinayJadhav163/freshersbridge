@@ -15,6 +15,7 @@ const nextConfig: NextConfig = {
     ],
   },
   images: {
+    unoptimized: true,
     formats: ['image/avif', 'image/webp'],
     minimumCacheTTL: 60 * 60 * 24 * 7, // 7 days
   },
@@ -56,6 +57,25 @@ const nextConfig: NextConfig = {
           {
             key: 'X-XSS-Protection',
             value: '1; mode=block',
+          },
+        ],
+      },
+      {
+        // Cache public pages at the CDN edge to protect free-tier compute limits
+        source: '/(jobs|internships|guides|companies|career-tools|about|contact|privacy-policy|terms|disclaimer|affiliate-disclosure)/:path*',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=0, s-maxage=3600, stale-while-revalidate=86400',
+          },
+        ],
+      },
+      {
+        source: '/(jobs|internships)',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=0, s-maxage=600, stale-while-revalidate=3600',
           },
         ],
       },

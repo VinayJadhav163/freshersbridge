@@ -30,8 +30,8 @@ export const metadata: Metadata = {
   },
 };
 
-// High-performance edge caching (revalidates every 10 minutes, sub-20ms TTFB globally)
-export const revalidate = 600;
+// High-performance edge caching (revalidates every 1 hour to minimize compute usage)
+export const revalidate = 3600;
 
 // Assign dynamic icons based on category slug
 function getCategoryIcon(slug: string) {
@@ -260,7 +260,7 @@ export default async function Home() {
               <Link
                 key={category.id}
                 href={`/jobs?category=${category.slug}`}
-                prefetch={true}
+                prefetch={false}
                 className="group flex flex-col items-center justify-center text-center px-3 py-5 rounded-xl border border-border bg-card shadow-xs transition-all hover:border-[#275df5] hover:shadow-md min-h-[148px]"
               >
                 <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-secondary group-hover:bg-[#275df5]/10 group-hover:scale-105 transition-all">
@@ -306,7 +306,7 @@ export default async function Home() {
           </h2>
           <Link
             href="/jobs"
-            prefetch={true}
+            prefetch={false}
             className="group inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-indigo-600 hover:text-indigo-500 w-fit"
           >
             <span>Browse All Full-Time Jobs</span>
@@ -328,7 +328,7 @@ export default async function Home() {
               </p>
               <Link
                 href="/jobs"
-                prefetch={true}
+                prefetch={false}
                 className="inline-flex items-center gap-1.5 rounded-lg bg-indigo-600 px-4 py-2 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500"
               >
                 Browse All Jobs
@@ -347,7 +347,7 @@ export default async function Home() {
             </h2>
             <Link
               href="/internships"
-              prefetch={true}
+              prefetch={false}
               className="group inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-emerald-600 dark:text-emerald-400 hover:text-emerald-500 w-fit"
             >
               <span>Browse All Internships</span>

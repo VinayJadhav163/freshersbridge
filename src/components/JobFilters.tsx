@@ -1,7 +1,7 @@
 'use client';
 
-import { useState, useEffect, useMemo } from 'react';
-import { useRouter, useSearchParams, usePathname } from 'next/navigation';
+import { useState, useMemo } from 'react';
+import { useSearchParams, usePathname } from 'next/navigation';
 import Link from 'next/link';
 import { Category } from '@/types';
 import { Check, RotateCcw, X, SlidersHorizontal } from 'lucide-react';
@@ -12,7 +12,6 @@ interface JobFiltersProps {
 }
 
 export default function JobFilters({ categories }: JobFiltersProps) {
-  const router = useRouter();
   const searchParams = useSearchParams();
   const pathname = usePathname();
   const [isMobileOpen, setIsMobileOpen] = useState(false);
@@ -30,14 +29,6 @@ export default function JobFilters({ categories }: JobFiltersProps) {
     (activeFeatured ? 1 : 0);
 
   const targetBasePath = pathname.startsWith('/internships') ? '/internships' : '/jobs';
-
-  // 🚀 Pre-warm Next.js browser router cache for all category filters on load for 0ms instant shifts
-  useEffect(() => {
-    sortedCategories.forEach((cat) => {
-      router.prefetch(`${targetBasePath}?category=${cat.slug}`);
-    });
-    router.prefetch(targetBasePath);
-  }, [sortedCategories, targetBasePath, router]);
 
   const getCategoryUrl = (categorySlug: string) => {
     const isCurrentlySelected = activeCategory === categorySlug;
@@ -62,7 +53,7 @@ export default function JobFilters({ categories }: JobFiltersProps) {
         <h3 className="text-sm font-bold uppercase tracking-wider text-foreground">Filters</h3>
         <Link
           href={targetBasePath}
-          prefetch={true}
+          prefetch={false}
           onClick={() => setIsMobileOpen(false)}
           className="inline-flex items-center gap-1 text-xs font-semibold text-indigo-600 hover:text-indigo-500 transition-colors cursor-pointer"
         >
@@ -85,7 +76,7 @@ export default function JobFilters({ categories }: JobFiltersProps) {
               <Link
                 key={category.id}
                 href={href}
-                prefetch={true}
+                prefetch={false}
                 onClick={() => setIsMobileOpen(false)}
                 className={`w-full text-left rounded-lg px-3 py-2.5 text-sm transition-all flex items-center justify-between gap-2 cursor-pointer ${
                   isSelected

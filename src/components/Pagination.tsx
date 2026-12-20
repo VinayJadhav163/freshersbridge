@@ -73,7 +73,7 @@ export default function Pagination({
         {currentPage > 1 ? (
           <Link
             href={baseUrl(currentPage - 1)}
-            prefetch={true}
+            prefetch={false}
             className="inline-flex h-9 items-center gap-1 rounded-xl border border-border bg-card px-3 text-xs font-bold text-foreground transition-all hover:bg-secondary hover:border-border/80 shadow-2xs"
             aria-label="Previous page"
           >
@@ -112,7 +112,7 @@ export default function Pagination({
               <Link
                 key={pageNum}
                 href={baseUrl(pageNum)}
-                prefetch={true}
+                prefetch={false}
                 className={`flex h-9 w-9 items-center justify-center rounded-xl text-xs font-bold transition-all shadow-2xs ${
                   isActive
                     ? 'bg-indigo-600 text-white shadow-xs font-extrabold scale-105'
@@ -130,7 +130,7 @@ export default function Pagination({
         {currentPage < totalPages ? (
           <Link
             href={baseUrl(currentPage + 1)}
-            prefetch={true}
+            prefetch={false}
             className="inline-flex h-9 items-center gap-1 rounded-xl border border-border bg-card px-3 text-xs font-bold text-foreground transition-all hover:bg-secondary hover:border-border/80 shadow-2xs"
             aria-label="Next page"
           >

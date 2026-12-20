@@ -69,7 +69,7 @@ export default function Navbar() {
                   <Link
                     key={link.name}
                     href={link.href}
-                    prefetch={true}
+                    prefetch={false}
                     className={`text-base font-semibold transition-colors hover:text-indigo-600 ${
                       isActive(link.href) ? 'text-indigo-600 font-bold' : 'text-foreground/80'
                     }`}

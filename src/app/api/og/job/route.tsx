@@ -1,9 +1,7 @@
 import { ImageResponse } from 'next/og';
 import { createClient } from '@supabase/supabase-js';
 
-export const runtime = 'edge';
-
-// We initialize a separate light client for Edge runtime if needed,
+// We initialize a separate light client for runtime compatibility,
 // using the environment variables directly to ensure compatibility.
 const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL || '';
 const supabaseAnonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || '';
