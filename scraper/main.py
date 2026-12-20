@@ -137,6 +137,33 @@ LOCATIONS = [
     "Remote"
 ]
 
+# Permanent employer opt-out blocklist (companies that requested exclusion from auto-aggregation)
+OPT_OUT_COMPANIES = (
+    "advance agility",
+    "advance agility india",
+    "advance agility private limited",
+    "advance agility ltd",
+)
+
+OPT_OUT_DOMAINS = (
+    "advanceagility.com",
+)
+
+
+def is_opted_out_employer(job: dict) -> bool:
+    """Returns True if the job belongs to an employer that requested permanent exclusion."""
+    company = str(job.get('company') or '').strip().lower()
+    title = str(job.get('title') or '').strip().lower()
+    apply_url = str(job.get('apply_url') or job.get('job_url') or '').strip().lower()
+    source_url = str(job.get('source_url') or '').strip().lower()
+
+    if any(name in company or name in title for name in OPT_OUT_COMPANIES):
+        return True
+    if any(domain in apply_url or domain in source_url for domain in OPT_OUT_DOMAINS):
+        return True
+    return False
+
+
 def is_fresher_job(job: dict) -> bool:
     """
     Bulletproof multi-stage gatekeeper for FreshersBridge.
@@ -152,6 +179,9 @@ def is_fresher_job(job: dict) -> bool:
     - Senior / Lead / Principal / Staff / Architect / Manager / Director / AVP / Consultant
     - Level II / 2 / SDE-2 / SDE II / SDET II / SDET-2 / L2 / Intermediate / II / III / IV
     """
+    if is_opted_out_employer(job):
+        return False
+
     raw_title = str(job.get('title') or '').strip()
     raw_desc = str(job.get('description') or '').strip()
     raw_elig = str(job.get('eligibility') or '').strip()
