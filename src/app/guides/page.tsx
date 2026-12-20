@@ -4,7 +4,7 @@ import { GUIDE_ARTICLES } from '@/lib/guidesData';
 import { 
   BookOpen, 
   Clock, 
-  Sparkles, 
+  Award, 
   ArrowRight, 
   GraduationCap, 
   Code, 
@@ -89,8 +89,8 @@ export default function GuidesPage() {
             <div className="space-y-4 max-w-4xl">
               <div className="flex items-center gap-2">
                 <span className="inline-flex items-center gap-1 rounded-full bg-indigo-600 px-3 py-0.5 text-xs font-bold text-white shadow-xs">
-                  <Sparkles className="h-3 w-3" />
-                  Featured Masterclass
+                  <Award className="h-3 w-3" />
+                  Featured Guide
                 </span>
                 <span className="text-xs font-semibold text-muted-foreground flex items-center gap-1">
                   <Clock className="h-3.5 w-3.5" />
@@ -99,7 +99,7 @@ export default function GuidesPage() {
               </div>
 
               <h2 className="text-xl sm:text-2xl lg:text-3xl font-extrabold text-foreground tracking-tight">
-                <Link href={`/guides/${GUIDE_ARTICLES[0].slug}`} prefetch={true} className="hover:text-indigo-600 transition-colors">
+                <Link href={`/guides/${GUIDE_ARTICLES[0].slug}`} prefetch={false} className="hover:text-indigo-600 transition-colors">
                   {GUIDE_ARTICLES[0].title}
                 </Link>
               </h2>
@@ -119,7 +119,7 @@ export default function GuidesPage() {
               <div className="pt-2">
                 <Link
                   href={`/guides/${GUIDE_ARTICLES[0].slug}`}
-                  prefetch={true}
+                  prefetch={false}
                   className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-xl bg-indigo-600 px-6 py-3 text-sm font-bold text-white shadow-md shadow-indigo-600/20 hover:bg-indigo-500 transition-all hover:scale-105 active:scale-95 text-center cursor-pointer"
                 >
                   <span>Read Full Guide</span>
@@ -143,7 +143,7 @@ export default function GuidesPage() {
               <Link
                 key={guide.id}
                 href={`/guides/${guide.slug}`}
-                prefetch={true}
+                prefetch={false}
                 className="group relative flex flex-col justify-between overflow-hidden rounded-2xl border border-border bg-card p-6 shadow-xs transition-all duration-300 hover:-translate-y-1 hover:border-indigo-500/50 hover:shadow-lg cursor-pointer"
               >
                 <div className="space-y-3">

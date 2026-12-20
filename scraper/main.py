@@ -405,8 +405,23 @@ def run_pipeline(use_ai: bool = False, force: bool = False):
             if is_fresher_job(job)
         ]
 
-    # Final Strict Quality Gatekeeper Pass
-    clean_final_jobs = [job for job in final_jobs if is_fresher_job(job)]
+    # Final Strict Quality Gatekeeper Pass (must be fresher-eligible AND have a real unique JD)
+    def has_quality_jd(job: dict) -> bool:
+        desc = str(job.get('description') or '').strip()
+        if len(desc) < 250:
+            return False
+        lower_desc = desc.lower()
+        banned_templates = [
+            "work alongside engineering and product teams to build, test, and maintain high-quality software applications",
+            "assist in collecting, cleaning, and preprocessing structured and",
+            "contribute to active software engineering tasks, feature implementation",
+        ]
+        return not any(t in lower_desc for t in banned_templates)
+
+    clean_final_jobs = [job for job in final_jobs if is_fresher_job(job) and has_quality_jd(job)]
+    skipped_thin = len([j for j in final_jobs if is_fresher_job(j)]) - len(clean_final_jobs)
+    if skipped_thin > 0:
+        logger.info(f"Skipped {skipped_thin} jobs with missing/short/templated descriptions.")
     logger.info(f"Total verified jobs ready for export: {len(clean_final_jobs)}")
 
     if not clean_final_jobs:

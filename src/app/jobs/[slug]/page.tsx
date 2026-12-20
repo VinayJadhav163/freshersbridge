@@ -30,6 +30,7 @@ import { Job } from '@/types';
 import { GUIDE_ARTICLES } from '@/lib/guidesData';
 import { fetchWithCache } from '@/lib/dataCache';
 import { getCompanyLogo, getCompanyColor } from '@/lib/companiesData';
+import { isExpiredJob, isThinOrTemplatedJob } from '@/lib/jobQuality';
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -118,10 +119,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     };
   }
 
-  // Stale jobs older than 60 days without an explicit deadline are automatically soft-expired
-  const isExpired = job.application_deadline
-    ? new Date(job.application_deadline).getTime() < Date.now()
-    : Date.now() - new Date(job.created_at).getTime() > 60 * 24 * 60 * 60 * 1000;
+  // Stale, short, or templated jobs are automatically excluded from indexing
+  const isExpired = isExpiredJob(job);
+  const isThin = isThinOrTemplatedJob(job);
 
   const isInternship = job.job_type === 'internship' || /\b(intern|internship|interns)\b/i.test(job.title);
   const roleType = isInternship ? 'Internship' : 'Job';
@@ -138,7 +138,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     alternates: {
       canonical: `https://freshersbridge.in/jobs/${job.slug}`,
     },
-    robots: isExpired
+    robots: isExpired || isThin
       ? {
           index: false,
           follow: true,

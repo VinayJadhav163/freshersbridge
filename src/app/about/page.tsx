@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { Metadata } from 'next';
-import { Target, Eye, Sparkles, CheckCircle2, ShieldCheck, Mail, ArrowLeft, Briefcase, GraduationCap, Filter, BookOpen } from 'lucide-react';
+import { Target, Eye, Users, CheckCircle2, ShieldCheck, Mail, ArrowLeft, Briefcase, GraduationCap, Filter, BookOpen, UserCheck } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'About Us | FreshersBridge',
@@ -28,7 +28,7 @@ export default function AboutPage() {
       {/* Hero Header */}
       <div className="rounded-2xl border border-border bg-card p-6 sm:p-10 shadow-sm space-y-4">
         <div className="inline-flex items-center gap-2 rounded-full bg-indigo-500/10 border border-indigo-500/20 px-3.5 py-1 text-xs font-bold text-indigo-600 dark:text-indigo-400">
-          <Sparkles className="h-3.5 w-3.5" /> Welcome to FreshersBridge
+          <Briefcase className="h-3.5 w-3.5" /> About FreshersBridge
         </div>
         <h1 className="text-3xl sm:text-4xl font-black text-foreground tracking-tight">
           About Us
@@ -176,11 +176,38 @@ export default function AboutPage() {
         </div>
       </div>
 
+      {/* Founder & Editorial Accountability (E-E-A-T) */}
+      <div className="rounded-2xl border border-border bg-card p-6 sm:p-10 shadow-sm space-y-4">
+        <div className="flex items-start gap-4">
+          <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-indigo-600 text-white font-black text-lg shadow-sm">
+            VJ
+          </div>
+          <div className="space-y-1.5 min-w-0">
+            <div className="flex flex-wrap items-center gap-2">
+              <h2 className="text-lg sm:text-xl font-black text-foreground">Vinay Jadhav</h2>
+              <span className="inline-flex items-center gap-1 rounded-full bg-indigo-50 dark:bg-indigo-950/60 border border-indigo-200 dark:border-indigo-800/60 px-2.5 py-0.5 text-[11px] font-bold text-indigo-700 dark:text-indigo-300">
+                <UserCheck className="h-3 w-3" /> Founder &amp; Lead Editor
+              </span>
+            </div>
+            <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed font-medium">
+              FreshersBridge is built and maintained independently by Vinay Jadhav to solve a real problem faced by Indian engineering and graduate freshers: noisy job boards packed with expired links, experienced roles mislabeled as fresher openings, and scam internship offers. Every guide is researched directly from real hiring drives, placement syllabus updates, and candidate feedback.
+            </p>
+            <p className="text-xs text-muted-foreground font-medium">
+              Spotted an expired link, incorrect detail, or suspicious offer? Email{' '}
+              <a href="mailto:freshersbridge@gmail.com" className="text-indigo-600 dark:text-indigo-400 font-bold hover:underline">
+                freshersbridge@gmail.com
+              </a>{' '}
+              and our team reviews reports within 24–48 hours.
+            </p>
+          </div>
+        </div>
+      </div>
+
       {/* Join Our Community & Contact CTA */}
       <div className="rounded-2xl border-2 border-indigo-500/30 bg-card text-foreground p-6 sm:p-10 shadow-lg space-y-6">
         <div className="space-y-3">
           <div className="inline-flex items-center gap-2 rounded-full bg-indigo-600/10 border border-indigo-500/20 px-3.5 py-1 text-xs font-bold text-indigo-600 dark:text-indigo-400">
-            <Sparkles className="h-3.5 w-3.5" /> Community & Support
+            <Users className="h-3.5 w-3.5" /> Community &amp; Support
           </div>
           <h2 className="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white">
             Join Our Community

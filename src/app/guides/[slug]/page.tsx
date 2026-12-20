@@ -10,7 +10,7 @@ import {
   BookOpen, 
   CheckCircle2, 
   ChevronRight, 
-  Sparkles,
+  Wrench,
   ArrowRight,
   Tag,
   HelpCircle,
@@ -160,11 +160,11 @@ export default async function GuideArticlePage({ params }: Props) {
 
       {/* Breadcrumb Navigation */}
       <nav className="flex items-center gap-2 text-xs font-semibold text-muted-foreground">
-        <Link href="/" prefetch={true} className="hover:text-indigo-600 transition-colors">
+        <Link href="/" prefetch={false} className="hover:text-indigo-600 transition-colors">
           Home
         </Link>
         <ChevronRight className="h-3 w-3" />
-        <Link href="/guides" prefetch={true} className="hover:text-indigo-600 transition-colors">
+        <Link href="/guides" prefetch={false} className="hover:text-indigo-600 transition-colors">
           Career Guides
         </Link>
         <ChevronRight className="h-3 w-3" />
@@ -225,12 +225,12 @@ export default async function GuideArticlePage({ params }: Props) {
             </div>
           </div>
 
-          {/* AEO / AI Overview Quick Direct Answer Card (GEO & Featured Snippet Booster) */}
+          {/* Quick Direct Answer Card (Featured Snippet Summary) */}
           {guide.directAnswerSummary && (
             <div className="relative overflow-hidden rounded-2xl border border-indigo-200/90 dark:border-indigo-900/70 bg-gradient-to-br from-indigo-50/80 via-card to-sky-50/70 dark:from-indigo-950/40 dark:via-card dark:to-card p-4 sm:p-6 shadow-xs">
               <div className="flex items-center gap-2 mb-2 text-indigo-700 dark:text-indigo-400 font-bold text-xs uppercase tracking-wider">
-                <Sparkles className="h-4 w-4 shrink-0" />
-                <span>Key Takeaways & Quick Answer (AI Overview)</span>
+                <BookOpen className="h-4 w-4 shrink-0" />
+                <span>Quick Summary &amp; Key Takeaways</span>
               </div>
               <p className="text-sm sm:text-base font-semibold text-foreground leading-relaxed">
                 {guide.directAnswerSummary}
@@ -256,7 +256,7 @@ export default async function GuideArticlePage({ params }: Props) {
           {/* Action Box: Free Career Tools */}
           <div className="rounded-2xl border border-indigo-200 dark:border-indigo-900/60 bg-gradient-to-br from-indigo-50/70 via-card to-card p-6 shadow-xs space-y-4">
             <div className="inline-flex items-center gap-1.5 rounded-full bg-indigo-600 px-2.5 py-0.5 text-[10px] font-bold text-white">
-              <Sparkles className="h-3 w-3" />
+              <Wrench className="h-3 w-3" />
               100% Free Tools
             </div>
             <h3 className="text-base font-bold text-foreground">
@@ -267,7 +267,7 @@ export default async function GuideArticlePage({ params }: Props) {
             </p>
             <Link
               href="/career-tools"
-              prefetch={true}
+              prefetch={false}
               className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-indigo-600 py-2.5 text-xs font-bold text-white shadow-xs hover:bg-indigo-500 transition-all"
             >
               <span>Explore Career Tools</span>
@@ -287,7 +287,7 @@ export default async function GuideArticlePage({ params }: Props) {
             <div className="space-y-2">
               <Link
                 href="/jobs"
-                prefetch={true}
+                prefetch={false}
                 className="flex items-center justify-between rounded-lg border border-border p-3 text-xs font-bold text-foreground hover:bg-secondary transition-all"
               >
                 <span>Browse Full-Time Jobs</span>
@@ -295,7 +295,7 @@ export default async function GuideArticlePage({ params }: Props) {
               </Link>
               <Link
                 href="/internships"
-                prefetch={true}
+                prefetch={false}
                 className="flex items-center justify-between rounded-lg border border-border p-3 text-xs font-bold text-foreground hover:bg-secondary transition-all"
               >
                 <span>Browse Tech Internships</span>
@@ -365,7 +365,7 @@ export default async function GuideArticlePage({ params }: Props) {
                   <Link
                     key={rel.id}
                     href={`/guides/${rel.slug}`}
-                    prefetch={true}
+                    prefetch={false}
                     className="group block space-y-1 text-xs"
                   >
                     <span className="font-bold text-foreground group-hover:text-indigo-600 transition-colors leading-snug break-words block">
@@ -383,7 +383,7 @@ export default async function GuideArticlePage({ params }: Props) {
           {/* Quick Career Tools Card beside FAQs */}
           <div className="rounded-2xl border border-indigo-200 dark:border-indigo-900/60 bg-gradient-to-br from-indigo-50/70 via-card to-card p-6 shadow-xs space-y-4">
             <div className="inline-flex items-center gap-1.5 rounded-full bg-indigo-600 px-2.5 py-0.5 text-[10px] font-bold text-white">
-              <Sparkles className="h-3 w-3" />
+              <Wrench className="h-3 w-3" />
               100% Free Tools
             </div>
             <h3 className="text-base font-bold text-foreground">
@@ -394,7 +394,7 @@ export default async function GuideArticlePage({ params }: Props) {
             </p>
             <Link
               href="/career-tools"
-              prefetch={true}
+              prefetch={false}
               className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-indigo-600 py-2.5 text-xs font-bold text-white shadow-xs hover:bg-indigo-500 transition-all"
             >
               <span>Explore Career Tools</span>

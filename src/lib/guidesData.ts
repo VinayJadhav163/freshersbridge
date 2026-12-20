@@ -2378,6 +2378,354 @@ When you find a bug in manual or automated testing, follow the standard life cyc
 5. **Attachments:** Screenshots with highlights, network HAR log, or browser console stack trace.
     `,
   },
+  {
+    id: '19',
+    slug: 'how-to-verify-internship-real-or-fake-scam-checklist-freshers',
+    title: 'How to Verify If an Internship or NGO Offer Is Real or Fake (2026 Red Flags Checklist)',
+    subtitle: 'A practical 10-point verification guide for Indian college students to spot fake internship certificates, pay-to-join schemes, and unverified NGO or startup offers before sharing personal details.',
+    description: 'Learn how to check whether an internship, training program, or NGO offer letter is legitimate or fake using MCA/CSR checks, domain verification, fee red flags, and candidate reviews.',
+    category: 'HR & Soft Skills',
+    readTime: '9 min read',
+    publishedAt: '2026-12-20',
+    updatedAt: '2026-12-20',
+    author: {
+      name: 'Vinay Jadhav',
+      role: 'Founder & Lead Editor, FreshersBridge',
+      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80',
+    },
+    tags: ['Internship Verification', 'Fake Internship', 'Scam Alert', 'Freshers', 'NGO Internship', 'Career Safety'],
+    tableOfContents: [
+      { id: 'why-verification-matters', title: '1. Why Students Must Verify Internships Before Joining' },
+      { id: 'registration-check', title: '2. Step 1: Verify Legal Registration (MCA, NGO Darpan & CSR)' },
+      { id: 'email-domain-check', title: '3. Step 2: Check Official Website, Email Domain & LinkedIn' },
+      { id: 'fee-red-flags', title: '4. Step 3: Fee, Deposit & "Mandatory Course" Red Flags' },
+      { id: 'offer-letter-audit', title: '5. Step 4: Inspect the Offer Letter & Role Description' },
+      { id: 'what-to-do-if-scammed', title: '6. What to Do If You Already Paid or Shared Documents' },
+    ],
+    directAnswerSummary: 'To verify whether an internship or NGO offer is genuine, check its legal registration (MCA portal for companies, NGO Darpan for trusts/NGOs), confirm the recruiter emails from an official company domain, verify active employees on LinkedIn, and walk away immediately if asked for any registration fee, security deposit, or mandatory paid course.',
+    content: `
+### 1. Why Students Must Verify Internships Before Joining
+
+Every placement season, thousands of Indian college students receive cold emails, WhatsApp forwards, and social media ads promising *"Guaranteed Internship Certificate"*, *"Work-from-Home NGO Internship"*, or *"Industrial Training with Stipend"*. While many startups, tech firms, and social-impact organizations run genuine programs, a growing number of low-quality or fraudulent operators target freshers for fees, free unpaid sales labor, or identity data.
+
+Spending **10 minutes** verifying an organization before signing an offer letter protects your money, personal documents, and college resume credibility.
+
+---
+
+### 2. Step 1: Verify Legal Registration (MCA, NGO Darpan & CSR)
+
+A legitimate Indian organization leaves a verifiable government record:
+
+- **For Private Limited Companies / LLPs:** Search the company name on the official **Ministry of Corporate Affairs (MCA)** portal (*mca.gov.in*) using **View Company / LLP Master Data**. Confirm the incorporation status is **Active**, check the incorporated year, and compare the registered address against their website footer.
+- **For NGOs / Foundations:** Search on **NGO Darpan** (*ngodarpan.gov.in*) run by NITI Aayog. Check for a valid Darpan Unique ID, registered trustees, and active social-sector focus. Note that **Darpan registration alone does not guarantee good internship mentorship**—always combine it with Step 3 and Step 4.
+- **Check Address on Google Maps:** Search the office address listed on their website. A real startup or NGO typically has a verifiable office building or coworking space, not a broken pin or unrelated shop.
+
+---
+
+### 3. Step 2: Check Official Website, Email Domain & LinkedIn
+
+| Check | Legitimate Sign | Major Red Flag |
+| :--- | :--- | :--- |
+| **Recruiter Email** | \`name@company.in\` or \`careers@company.com\` | \`hr.company2026@gmail.com\` or Telegram-only DMs |
+| **LinkedIn Company Page** | Real engineers/mentors with work history, consistent posts | Hundreds of "Interns" listed, almost **zero full-time staff** |
+| **Website Quality** | Clear leadership page, privacy policy, real product/project details | Copy-pasted template site, broken links, stock team photos |
+| **Selection Process** | At least a basic screening task, portfolio check, or short interview | **Instant offer letter** within minutes of filling a Google Form |
+
+> **Pro Tip:** Message 2–3 past interns on LinkedIn directly and ask: *"Did you work on a real project with mentor code reviews, or was it mainly fundraising/sharing posts?"*
+
+---
+
+### 4. Step 3: Fee, Deposit & "Mandatory Course" Red Flags
+
+Legitimate internships **pay you** or offer genuine unpaid learning—they **never** charge you to work:
+
+1. **Upfront Registration / Onboarding Fee:** Requests for ₹199, ₹499, ₹1,500, or a "refundable security deposit" before issuing an offer letter or joining kit.
+2. **Certificate Processing Fee:** Letting you join for free but demanding money at the end to unlock your completion certificate.
+3. **Forced Fundraising Targets:** Especially common in some unverified NGO programs where "interns" are told their certificate depends on bringing donations or paying the gap themselves.
+4. **Disguised Course Sales:** Calling a paid ₹5,000–₹15,000 recorded video course an "internship" with no actual team, product, or engineering work.
+
+---
+
+### 5. Step 4: Inspect the Offer Letter & Role Description
+
+Before replying *"I accept"*, read every line of the offer PDF:
+
+- **Specific Role & Mentor:** Does it state your exact track (e.g., *React Frontend Intern*), duration, start/end dates, and reporting manager?
+- **Stipend Clarity:** Avoid vague wording like *"performance-based up to ₹15,000"* without clear written criteria.
+- **No Unreasonable Penalties:** Freshers should not sign legal bond penalties or surrender original mark sheets/certificates.
+- **Check Domain Consistency:** Confirm the sender's email domain matches the exact URL on the letterhead.
+
+---
+
+### 6. What to Do If You Already Paid or Shared Documents
+
+If you realize an offer is suspicious:
+
+- **Stop sending money or documents immediately**—never pay a "cancellation fee" to close an offer.
+- **Never share OTPs, bank passwords, or full Aadhaar/PAN scans** before verifying payroll legitimacy.
+- **Report financial fraud in India:** Call **1930** (National Cyber Crime Helpline) or file a complaint at **cybercrime.gov.in** with payment screenshots and chat logs.
+- **Warn your college placement cell:** Alert your TPO so classmates don't fall for the same listing.
+    `,
+  },
+  {
+    id: '20',
+    slug: 'reliance-get-2027-syllabus-exam-pattern-preparation-guide',
+    title: 'Reliance Industries (RIL) GET 2027: Eligibility, Syllabus, Exam Pattern & Preparation Guide',
+    subtitle: 'Complete roadmap to crack the Reliance Graduate Engineer Trainee (GET) 2027 recruitment drive—covering online assessment sections, core engineering topics, technical interviews, and tips.',
+    description: 'Prepare for the Reliance GET 2027 (RIL Graduate Engineer Trainee) drive with detailed eligibility criteria, aptitude & domain test pattern, expected technical interview questions, and a 4-week study plan.',
+    category: 'Company Patterns',
+    readTime: '11 min read',
+    publishedAt: '2026-12-20',
+    updatedAt: '2026-12-20',
+    author: {
+      name: 'Vinay Jadhav',
+      role: 'Founder & Lead Editor, FreshersBridge',
+      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80',
+    },
+    tags: ['Reliance GET 2027', 'RIL GET', 'Graduate Engineer Trainee', 'Off-Campus', 'Freshers 2027', 'Core Engineering'],
+    tableOfContents: [
+      { id: 'overview', title: '1. About Reliance Industries GET 2027 Drive' },
+      { id: 'eligibility', title: '2. Expected Eligibility Criteria & Branches' },
+      { id: 'selection-process', title: '3. Multi-Stage Selection Process & Exam Pattern' },
+      { id: 'syllabus', title: '4. Section-Wise Syllabus (Aptitude & Technical)' },
+      { id: 'interview-questions', title: '5. Frequently Asked Technical & HR Interview Questions' },
+      { id: 'study-plan', title: '6. Practical 4-Week Preparation Roadmap' },
+    ],
+    directAnswerSummary: 'The Reliance Industries (RIL) Graduate Engineer Trainee (GET) recruitment drive selects B.E./B.Tech freshers through an online aptitude + core domain technical assessment followed by technical and HR interviews. Aim for strong fundamentals in your core branch, clean quantitative aptitude speed, and thorough clarity on your final-year project and industrial safety basics.',
+    content: `
+### 1. About Reliance Industries GET 2027 Drive
+
+Reliance Industries Limited (RIL) recruits final-year engineering graduates each year through its flagship **Graduate Engineer Trainee (GET)** program across Jamnagar, Hazira, Dahej, Nagothane, Vadodara, Navi Mumbai, and Jio digital hubs. GET roles span **Digital/IT/Software**, **Electrical & Instrumentation**, **Chemical**, **Mechanical**, and **Electronics**.
+
+---
+
+### 2. Expected Eligibility Criteria & Branches
+
+While exact drive notices vary by business unit (O2C, Retail, Jio, New Energy), historical RIL GET eligibility typically includes:
+
+- **Degree:** Full-time B.E. / B.Tech in CS/IT, ECE, EEE, Mechanical, Chemical, or Instrumentation.
+- **Academic Consistency:** Generally **60% or 6.5+ CGPA** across 10th, 12th, and engineering semesters (no active backlogs at the time of joining).
+- **Batch:** 2027 graduating batch (and occasionally 2026 depending on business-unit openings).
+- **Age / Gap Limits:** Typically up to 1 year of academic gap allowed; medical fitness clearance is mandatory for plant/refinery roles.
+
+> *Always confirm exact cutoffs and dates on the official Reliance Careers portal (careers.ril.com) or your campus T&P notice before applying.*
+
+---
+
+### 3. Multi-Stage Selection Process & Exam Pattern
+
+| Stage | Format | Key Evaluation Areas |
+| :--- | :--- | :--- |
+| **Stage 1: Online Assessment** | ~60–90 Mins (MCQ) | Quantitative Aptitude, Logical Reasoning, Verbal Ability & Core Branch Technical MCQs |
+| **Stage 2: Technical Interview** | 30–45 Mins (Panel) | Core subject fundamentals, final-year project, practical troubleshooting & coding (for IT roles) |
+| **Stage 3: HR & Behavioral Round** | 15–20 Mins | Relocation flexibility (e.g., Jamnagar/Dahej), safety mindset, teamwork & long-term career goals |
+
+---
+
+### 4. Section-Wise Syllabus (Aptitude & Technical)
+
+#### Cognitive / Aptitude Section
+- **Quantitative:** Percentages, Ratio & Proportion, Profit & Loss, Time-Speed-Distance, Time & Work, Probability, Data Interpretation (tables & bar charts).
+- **Logical Reasoning:** Seating arrangements, Syllogisms, Blood relations, Number/Letter series, Coding-Decoding.
+- **Verbal:** Reading comprehension, sentence correction, synonyms/antonyms, and business email comprehension.
+
+#### Core Technical Section (Branch-Specific)
+- **For CS / IT / Jio Digital Tracks:** Data Structures (Arrays, Strings, HashMaps, Trees), SQL Joins & Normalization, OOPs concepts, OS Scheduling & Deadlocks, Computer Networks (OSI/TCP-IP), and Python/Java/C++ fundamentals.
+- **For ECE / Instrumentation:** Control Systems, Microcontrollers, Analog/Digital Electronics, Sensors & Transducers, PLC/SCADA basics.
+- **For Mechanical / Chemical:** Thermodynamics, Fluid Mechanics, Heat Transfer, Pumps/Valves, Material Science, and Process Safety fundamentals.
+
+---
+
+### 5. Frequently Asked Technical & HR Interview Questions
+
+1. **"Walk me through your final-year engineering project."** — Be ready to sketch the block diagram, justify component/tech choices, and explain one technical bottleneck you personally solved.
+2. **"Why do you want to join Reliance Industries specifically?"** — Reference Reliance's scale across Energy, New Energy (Solar/Green Hydrogen), Retail, and Jio digital platforms.
+3. **"Are you comfortable relocating to manufacturing or refinery townships like Jamnagar or Dahej?"** — Give a clear, honest, confident answer. Relocation readiness is critical for plant GET postings.
+4. **Branch-Core Rapid Fire:**
+   - *CS/IT:* Difference between process and thread, ACID properties, REST vs GraphQL, SQL \`GROUP BY\` vs \`HAVING\`.
+   - *Core:* Working principle of a PID controller, centrifugal pump cavitation, safety interlocks, or star-delta motor starters.
+
+---
+
+### 6. Practical 4-Week Preparation Roadmap
+
+- **Week 1 — Aptitude Speed:** Drill 35–40 timed aptitude MCQs daily focusing on accuracy above 80% without calculator shortcuts.
+- **Week 2 — Core Branch Revision:** Re-read your top 4 university subjects (short formula sheets + conceptual MCQs from previous GATE 1-mark questions work brilliantly for RIL technical rounds).
+- **Week 3 — Project & Coding Polish:** Prepare a crisp 2-minute explanation of your academic project and solve 20 foundational coding/SQL problems (for digital roles).
+- **Week 4 — Full Mock Tests & HR Prep:** Take 2 full-length timed mock tests, review mistakes, and prepare STAR-format answers for teamwork and relocation questions.
+    `,
+  },
+  {
+    id: '21',
+    slug: 'wells-fargo-technology-program-intern-2027-interview-guide',
+    title: 'Wells Fargo Technology Program Intern 2027: Hiring Process, Coding Prep & Interview Guide',
+    subtitle: 'Everything B.E./B.Tech and MCA students need to prepare for the Wells Fargo Technology Program Internship in Hyderabad, Bengaluru, and Chennai.',
+    description: 'Crack the Wells Fargo Technology Program Intern 2027 process: Eligibility, online coding assessment pattern, core CS interview rounds, behavioral tips, and key preparation resources.',
+    category: 'Company Patterns',
+    readTime: '10 min read',
+    publishedAt: '2026-12-20',
+    updatedAt: '2026-12-20',
+    author: {
+      name: 'Vinay Jadhav',
+      role: 'Founder & Lead Editor, FreshersBridge',
+      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80',
+    },
+    tags: ['Wells Fargo', 'Wells Fargo Internship', 'Technology Program Intern', '2027 Batch', 'Software Engineering', 'Banking Tech'],
+    tableOfContents: [
+      { id: 'overview', title: '1. About the Wells Fargo Technology Program Internship' },
+      { id: 'hiring-process', title: '2. Typical Hiring & Assessment Stages' },
+      { id: 'coding-oa', title: '3. Online Assessment: DSA & Core CS Focus' },
+      { id: 'technical-interview', title: '4. Technical Interview Questions & Topics' },
+      { id: 'behavioral-interview', title: '5. Behavioral Round: FinTech & Teamwork Readiness' },
+      { id: 'resume-tips', title: '6. Resume & Application Checklist for 2027 Batch' },
+    ],
+    directAnswerSummary: 'The Wells Fargo Technology Program Internship targets pre-final-year CS/IT/allied engineering students for India tech centers (Hyderabad, Bengaluru, Chennai). Focus on clean medium-level DSA (arrays, strings, hash maps, trees, graphs), strong Java/Python OOPs, SQL queries, REST API fundamentals, and structured STAR behavioral stories.',
+    content: `
+### 1. About the Wells Fargo Technology Program Internship
+
+Wells Fargo operates major global technology centers in **Hyderabad**, **Bengaluru**, and **Chennai**, building enterprise banking platforms, payment systems, cloud infrastructure, cybersecurity tools, and data analytics pipelines. The **Technology Program Intern** role is one of India's strongest campus and off-campus pathways toward a full-time Technology Associate / Software Engineer PPO.
+
+---
+
+### 2. Typical Hiring & Assessment Stages
+
+1. **Resume Shortlisting:** Screened on CS fundamentals, projects, CGPA/eligibility, and clean ATS formatting.
+2. **Online Assessment (Coding + MCQs):** Conducted on HackerRank / SHL / similar platforms (~60–90 minutes). Usually includes **2 coding problems** plus technical/business-logic MCQs.
+3. **Technical Interview (45–60 mins):** Live coding walkthrough, project architecture deep-dive, Java/Python OOPs, DBMS/SQL, and basic OS/Networks.
+4. **Managerial / Behavioral Interview (30–45 mins):** Collaboration, problem ownership, communication clarity, and alignment with responsible banking values.
+
+---
+
+### 3. Online Assessment: DSA & Core CS Focus
+
+The coding problems generally sit in the **LeetCode Easy–Medium** band:
+
+- **High-Frequency Patterns:**
+  - Arrays & Two Pointers (Sliding Window, Prefix Sums)
+  - Hash Maps & Frequency Counting (Anagrams, Subarray Sum = K)
+  - Strings & Parsing (Balanced Brackets, Longest Palindromic Substring)
+  - Sorting, Binary Search & Greedy Intervals
+  - Basic Trees / BFS / DFS & Simple Dynamic Programming
+
+- **Best Tip:** Prioritize **clean, bug-free code with edge-case handling** (empty input, duplicates, integer overflow) and mention time/space complexity clearly.
+
+---
+
+### 4. Technical Interview Questions & Topics
+
+Expect a blend of coding fundamentals and practical engineering scenarios:
+
+1. **Java / OOPs (Very Common in Banking Tech):**
+   - Difference between \`abstract class\` and \`interface\`, \`HashMap\` internal working & collision handling, immutability of \`String\`, exception handling best practices.
+2. **Database & SQL:**
+   - Primary vs Foreign key, Indexing trade-offs, Transactions & ACID properties (critical in financial transfers!), writing \`JOIN\` + \`GROUP BY\` + window function queries.
+3. **System / API Basics:**
+   - What happens when a user clicks *"Transfer Money"*? (Idempotency, authentication, rollback on failure, logging/auditing.)
+4. **Academic Project Deep-Dive:**
+   - Why did you choose this stack? How did you store passwords securely? How would your app behave with 10x traffic?
+
+---
+
+### 5. Behavioral Round: FinTech & Teamwork Readiness
+
+Wells Fargo places strong weight on **integrity, risk awareness, teamwork, and clear communication**. Prepare concrete **STAR (Situation, Task, Action, Result)** stories for:
+
+- A time you found and fixed a tricky bug before a deadline.
+- A disagreement in a hackathon or semester team project and how you resolved it constructively.
+- A technical concept you had to learn quickly from scratch.
+- Why banking/financial technology interests you (reliability, security, scale).
+
+---
+
+### 6. Resume & Application Checklist for 2027 Batch
+
+- Keep your resume to **1 clean ATS-friendly page** (single column, PDF, no tables/graphics).
+- Highlight **2 deployed technical projects** with measurable outcomes and live GitHub links.
+- Mention core keywords matching the JD: \`Java / Python\`, \`Data Structures & Algorithms\`, \`SQL / PostgreSQL\`, \`REST APIs\`, \`Git\`, \`Testing\`.
+- Monitor official postings directly at *wellsfargojobs.com* and double-check deadlines early—slots fill quickly.
+    `,
+  },
+  {
+    id: '22',
+    slug: 'java-developer-fresher-jobs-pune-bangalore-roadmap-2026',
+    title: 'Java Developer & Associate Software Engineer Roadmap for Freshers (Pune, Bengaluru & Off-Campus 2026)',
+    subtitle: 'A practical hiring roadmap to land your first Java Developer or Associate Software Engineer role in India—skills companies test, project ideas, and city-wise hiring hubs.',
+    description: 'Step-by-step guide to landing Java Developer and Associate Software Engineer fresher jobs in Pune, Bengaluru, Hyderabad, and remote India with Core Java, Spring Boot, SQL, and interview prep.',
+    category: 'Career Roadmaps',
+    readTime: '11 min read',
+    publishedAt: '2026-12-20',
+    updatedAt: '2026-12-20',
+    author: {
+      name: 'Vinay Jadhav',
+      role: 'Founder & Lead Editor, FreshersBridge',
+      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80',
+    },
+    tags: ['Java Developer', 'Associate Software Engineer', 'Pune Jobs', 'Bengaluru Jobs', 'Spring Boot', 'Freshers 2026'],
+    tableOfContents: [
+      { id: 'demand', title: '1. Why Java & ASE Roles Dominate Indian Fresher Hiring' },
+      { id: 'city-hubs', title: '2. Top Indian Tech Hubs (Pune, Bengaluru, Hyderabad)' },
+      { id: 'skill-stack', title: '3. Exact 2026 Skill Stack Employers Screen For' },
+      { id: 'projects', title: '4. 2 Portfolio Projects That Actually Get Interviews' },
+      { id: 'interview-checklist', title: '5. Associate Software Engineer Interview Checklist' },
+      { id: 'daily-strategy', title: '6. Weekly Off-Campus Application Routine' },
+    ],
+    directAnswerSummary: 'To land a Java Developer or Associate Software Engineer fresher role in Pune, Bengaluru, or Hyderabad, focus on Core Java (OOPs, Collections, Streams, Exceptions), Spring Boot REST APIs, PostgreSQL/MySQL queries, foundational DSA, Git, and 2 deployed backend projects with clean READMEs and API documentation.',
+    content: `
+### 1. Why Java & ASE Roles Dominate Indian Fresher Hiring
+
+Across Indian IT services firms, banking GCCs, product companies, and SaaS startups, **Java + Spring Boot** powers the largest share of entry-level backend systems. Job titles vary—*Associate Software Engineer (ASE)*, *Graduate Engineer Trainee (GET)*, *Junior Java Developer*, or *Systems Engineer*—but the underlying skill bar is remarkably consistent.
+
+---
+
+### 2. Top Indian Tech Hubs (Pune, Bengaluru, Hyderabad)
+
+- **Pune (Hinjawadi, Kharadi, Magarpatta):** Strong concentration of banking GCCs, automotive software, enterprise IT services, and B2B SaaS teams hiring Java freshers year-round.
+- **Bengaluru (Electronic City, Whitefield, ORR):** Largest volume of product startups, fintechs, and global engineering centers; higher competition and higher average fresher CTC.
+- **Hyderabad (HITEC City, Gachibowli):** Fast-growing cloud, healthcare tech, and global banking centers hiring heavily for ASE and Java Full-Stack trainees.
+
+---
+
+### 3. Exact 2026 Skill Stack Employers Screen For
+
+| Layer | Must-Know Topics |
+| :--- | :--- |
+| **Core Java (Java 17/21)** | OOPs, \`String\` pool, Collections (\`ArrayList\`, \`HashMap\`, \`HashSet\`), Streams API, Lambdas, Exception Handling, Multithreading basics |
+| **Backend Framework** | Spring Boot (Controllers, Services, Repositories), Dependency Injection, REST API design, Validation, Global Exception Handling, JWT Auth |
+| **Database & SQL** | PostgreSQL / MySQL, Joins, \`GROUP BY\` / \`HAVING\`, Subqueries, Indexing, Normalization (1NF–3NF), JPA / Hibernate |
+| **DSA Fundamentals** | Arrays, Strings, HashMaps, Stack/Queue, LinkedList, Recursion, Basic Trees & Sorting/Searching |
+| **Engineering Workflow** | Git/GitHub PRs, Postman API testing, Maven/Gradle, Basic JUnit unit tests, Docker basics (bonus) |
+
+---
+
+### 4. 2 Portfolio Projects That Actually Get Interviews
+
+Skip generic calculator clones. Build **two clean, documented, deployed backend projects**:
+
+1. **Job Application Tracker REST API (Spring Boot + PostgreSQL + JWT)**
+   - User registration/login with BCrypt hashing & JWT tokens.
+   - Full CRUD endpoints for applications, status filters (\`APPLIED\`, \`INTERVIEW\`, \`OFFER\`), pagination, and Swagger/OpenAPI docs.
+2. **Inventory & Order Processing Micro-Service (Java + MySQL + Transactions)**
+   - Demonstrates \`@Transactional\` stock updates, rollback on insufficient balance, proper HTTP status codes, and JUnit integration tests.
+
+---
+
+### 5. Associate Software Engineer Interview Checklist
+
+- Explain **Compile-time vs Runtime Polymorphism** with a real Spring example.
+- Explain **\`equals()\` and \`hashCode()\` contract** in Java \`HashMap\`.
+- Write a SQL query for **Nth highest salary** and **finding duplicate emails**.
+- Trace a request through Spring Boot: \`HTTP Request → Filter/Auth → Controller → Service → Repository → DB\`.
+- Walk through **HTTP methods & status codes** (\`200\`, \`201\`, \`400\`, \`401\`, \`403\`, \`404\`, \`500\`).
+
+---
+
+### 6. Weekly Off-Campus Application Routine
+
+- **Mon–Fri (60 mins/day):** Apply directly to **5–8 verified official career pages** within 48 hours of posting (prioritize direct Workday/Greenhouse/company portals).
+- **30 mins/day:** Solve 1–2 Easy/Medium DSA problems in Java + 1 SQL query.
+- **Weekend:** Send 5 concise LinkedIn referral notes to engineers at target Pune/Bengaluru companies referencing a specific job ID and your GitHub project link.
+    `,
+  },
 ];
 
 export function getGuideBySlug(slug: string): GuideArticle | undefined {

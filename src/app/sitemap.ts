@@ -2,6 +2,7 @@ import { MetadataRoute } from 'next';
 import { supabase } from '@/lib/supabase';
 import { GUIDE_ARTICLES } from '@/lib/guidesData';
 import { COMPANIES_DATA } from '@/lib/companiesData';
+import { isIndexableJob } from '@/lib/jobQuality';
 
 export const revalidate = 43200; // Cache sitemap for 12 hours (avoids Vercel free-tier write limits)
 
@@ -100,24 +101,16 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.85,
   }));
 
-  // Dynamic job details & internship routes fetched from the database (Curated active listings only)
+  // Dynamic job details & internship routes (strictly fresh, unique, non-templated listings only)
   try {
     const { data: jobs } = await supabase
       .from('jobs')
-      .select('slug, created_at, apply_url, title, application_deadline')
+      .select('slug, created_at, apply_url, title, description, application_deadline')
       .order('created_at', { ascending: false })
-      .limit(300);
+      .limit(500);
 
     if (jobs && jobs.length > 0) {
-      const nowTime = Date.now();
-      const sixtyDaysAgo = nowTime - 60 * 24 * 60 * 60 * 1000;
-      // Filter out expired jobs so Googlebot only encounters active, verified listings during quality audits
-      const activeJobs = jobs.filter((job) => {
-        if (job.application_deadline) {
-          return new Date(job.application_deadline).getTime() >= nowTime;
-        }
-        return new Date(job.created_at).getTime() >= sixtyDaysAgo;
-      });
+      const activeJobs = jobs.filter((job) => isIndexableJob(job)).slice(0, 250);
 
       const dynamicJobRoutes: MetadataRoute.Sitemap = activeJobs.map((job) => ({
         url: `${baseUrl}/jobs/${job.slug}`,

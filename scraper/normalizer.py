@@ -808,18 +808,8 @@ def clean_and_extract_core_jd(raw_desc: str, company: str = "", title: str = "")
     return res
 
 def generate_structured_jd(title: str, company: str, location: str, eligibility: str, skills: str, category_name: str) -> str:
-    """Generates a clean, professional JD without company fluff or raw markdown artifacts."""
-    return f"""Key Responsibilities:
-• Work alongside engineering and product teams to build, test, and maintain high-quality software applications.
-• Develop clean, maintainable, and efficient code adhering to software engineering best practices and agile workflows.
-• Participate in feature design, bug fixes, unit testing, and technical documentation.
-• Continuously learn new tools, technologies, and modern development frameworks relevant to {category_name}.
-
-Requirements & Qualifications:
-• Education: {eligibility}
-• Required Technical Skills: {skills}
-• Mindset: Strong analytical mindset, solid foundation in programming and data structures, and excellent problem-solving abilities.
-""".strip()
+    """Deprecated: never fabricate boilerplate copy-paste JDs (hurts SEO & AdSense quality)."""
+    return ""
 
 
 def normalize_job_dict(job: Dict[str, Any], query_loc: str = "") -> Dict[str, Any]:
@@ -845,10 +835,9 @@ def normalize_job_dict(job: Dict[str, Any], query_loc: str = "") -> Dict[str, An
     else:
         eligibility = existing_elig
     
-    # Clean and enrich description
-    category_display = cat_slug.replace('-', ' ').title()
+    # Clean real description only — never inject fake/templated boilerplate JDs
     if len(raw_desc) < 120 or raw_desc.startswith("Great opportunity for") or raw_desc.endswith("role at " + company):
-        description = generate_structured_jd(title, company, location, eligibility, skills, category_display)
+        description = ""
     else:
         description = clean_and_extract_core_jd(raw_desc, company, title)
 
