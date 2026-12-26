@@ -5408,5 +5408,34 @@
     },
     "privacy": "public",
     "posted_at": "2026-11-19T07:56:19.602495+00:00"
+  },
+  {
+    "id": 198,
+    "company": "Qualcomm",
+    "title": "Engineer",
+    "slug": "engineer-qualcomm",
+    "salary": "Not Disclosed / As per Industry Standards",
+    "location": "Bangalore, Karnataka, India",
+    "apply_url": "https://www.linkedin.com/jobs/view/4489270410",
+    "freshersbridge_url": "https://freshersbridge.in/jobs/engineer-qualcomm",
+    "youtube_video_id": "GbPl9dzRyS4",
+    "shorts_url": "https://www.youtube.com/shorts/GbPl9dzRyS4",
+    "meta_results": {
+      "instagram": {
+        "status": "failed",
+        "media_id": null,
+        "comment_id": null,
+        "url": null
+      },
+      "facebook": {
+        "status": "failed",
+        "video_id": null,
+        "comment_id": null,
+        "url": null
+      },
+      "timestamp": "2026-12-26T13:56:14.765218+00:00"
+    },
+    "privacy": "public",
+    "posted_at": "2026-12-26T13:56:40.476281+00:00"
   }
 ]
