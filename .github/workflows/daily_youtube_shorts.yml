@@ -1,8 +1,9 @@
 name: Daily YouTube Shorts Autoposter
 
 on:
-  schedule:
-    - cron: '0 3,8,14 * * *'  # 03:00 UTC (08:30 AM IST), 08:00 UTC (01:30 PM IST), 14:00 UTC (07:30 PM IST)
+  # PAUSED per user request (2026-12-26). Uncomment schedule below to re-enable.
+  # schedule:
+  #   - cron: '0 3,8,14 * * *'  # 03:00 UTC (08:30 AM IST), 08:00 UTC (01:30 PM IST), 14:00 UTC (07:30 PM IST)
   workflow_dispatch:
     inputs:
       privacy:
