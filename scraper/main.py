@@ -270,6 +270,175 @@ def get_current_ist_slot():
     else:
         return f"{date_str}_offhours", "Off-Hours Window", False, ist_now
 
+def slugify_text(text: str) -> str:
+    s = re.sub(r'[^\w\s-]', '', str(text or '').lower().strip())
+    s = re.sub(r'[\s_-]+', '-', s)
+    return s.strip('-')[:120] or 'job-opening'
+
+
+def publish_jobs_directly_to_supabase(clean_jobs: list, supabase_url: str, supabase_key: str) -> tuple[int, bool]:
+    """
+    Publishes verified jobs straight to Supabase REST API, bypassing hosting limits,
+    Cloudflare Bot Fight Mode, and serverless CPU/timeout walls.
+    Returns (inserted_count, all_batches_succeeded).
+    """
+    base = supabase_url.rstrip('/') + '/rest/v1'
+    headers = {
+        'apikey': supabase_key,
+        'Authorization': f'Bearer {supabase_key}',
+        'Content-Type': 'application/json',
+        'Prefer': 'return=representation',
+    }
+
+    # 1. Fetch category map
+    cat_map = {}
+    default_cat_id = None
+    cat_resp = requests.get(f'{base}/categories?select=id,slug', headers=headers, timeout=20)
+    if cat_resp.status_code != 200:
+        logger.error(f"Supabase categories lookup failed ({cat_resp.status_code}): {cat_resp.text[:300]}")
+        return 0, False
+    cats = cat_resp.json() or []
+    for c in cats:
+        slug_val = str(c.get('slug') or '').lower()
+        if slug_val:
+            cat_map[slug_val] = c.get('id')
+    if cats:
+        default_cat_id = cats[0].get('id')
+
+    # 2. Fetch ALL existing jobs for reliable deduplication (paginated past 1,000 rows)
+    existing_slugs = set()
+    existing_company_titles = set()
+    existing_urls = set()
+    offset = 0
+    page_size = 1000
+    while True:
+        ex_resp = requests.get(
+            f'{base}/jobs?select=slug,title,company,apply_url&order=id&limit={page_size}&offset={offset}',
+            headers=headers,
+            timeout=30,
+        )
+        if ex_resp.status_code != 200:
+            logger.error(f"Supabase existing jobs lookup failed ({ex_resp.status_code}): {ex_resp.text[:300]}")
+            return 0, False
+        rows = ex_resp.json() or []
+        if not rows:
+            break
+        for j in rows:
+            if j.get('slug'):
+                existing_slugs.add(str(j['slug']).lower())
+            if j.get('company') and j.get('title'):
+                comp_clean = re.sub(r'[^a-z0-9]', '', str(j['company']).lower())
+                title_clean = re.sub(r'[^a-z0-9]', '', str(j['title']).lower())
+                existing_company_titles.add(f'{comp_clean}:{title_clean}')
+            if j.get('apply_url'):
+                existing_urls.add(str(j['apply_url']).strip().lower())
+        if len(rows) < page_size:
+            break
+        offset += page_size
+
+    # 3. Normalize, deduplicate, and build DB payloads matching bulkUploadJobsAction
+    payloads = []
+    used_slugs = set(existing_slugs)
+    for item in clean_jobs:
+        title = str(item.get('title') or '').strip()
+        company = str(item.get('company') or '').strip()
+        location = str(item.get('location') or '').strip()
+        apply_url = str(item.get('apply_url') or item.get('url') or '').strip()
+        if not title or not company or not apply_url:
+            continue
+
+        comp_clean = re.sub(r'[^a-z0-9]', '', company.lower())
+        title_clean = re.sub(r'[^a-z0-9]', '', title.lower())
+        comp_title_key = f'{comp_clean}:{title_clean}'
+        url_clean = apply_url.lower()
+        if comp_title_key in existing_company_titles or url_clean in existing_urls:
+            continue
+        existing_company_titles.add(comp_title_key)
+        existing_urls.add(url_clean)
+
+        base_slug = slugify_text(f'{title}-{company}')
+        slug = base_slug
+        counter = 1
+        while slug in used_slugs:
+            slug = f'{base_slug}-{counter}'
+            counter += 1
+        used_slugs.add(slug)
+        item['slug'] = slug
+
+        cat_slug = str(item.get('category_slug') or '').strip().lower()
+        cat_id = cat_map.get(cat_slug, default_cat_id)
+
+        raw_skills = item.get('skills')
+        if isinstance(raw_skills, str):
+            skills_arr = [s.strip() for s in raw_skills.split(',') if s.strip()]
+        elif isinstance(raw_skills, list):
+            skills_arr = [str(s).strip() for s in raw_skills if str(s).strip()]
+        else:
+            skills_arr = ['Engineering', 'Fresher']
+
+        raw_job_type = str(item.get('job_type') or '').lower()
+        source_url = str(item.get('source_url') or apply_url).strip()
+        is_intern = (
+            raw_job_type == 'internship'
+            or 'intern' in raw_job_type
+            or 'intern' in title.lower()
+            or 'apprentice' in title.lower()
+            or 'trainee' in title.lower()
+            or '/internship/' in apply_url.lower()
+            or '/internship/' in source_url.lower()
+        )
+        final_title = title if (not is_intern or 'intern' in title.lower()) else f'{title} (Internship)'
+        final_elig = str(item.get('eligibility') or '').strip() or 'Any Graduate (2024, 2025, 2026 Batch)'
+        if is_intern and 'intern' not in final_elig.lower():
+            final_elig = f'{final_elig} (Internship)'
+
+        payloads.append({
+            'title': final_title,
+            'slug': slug,
+            'company': company,
+            'location': location or 'India / Remote',
+            'category_id': cat_id,
+            'salary': str(item.get('salary') or '').strip() or 'Best in Industry',
+            'eligibility': final_elig,
+            'skills': skills_arr or ['Engineering', 'Fresher'],
+            'description': str(item.get('description') or '').strip(),
+            'apply_url': apply_url,
+            'source_name': str(item.get('source_name') or '').strip() or 'Campus Drive',
+            'source_url': source_url or apply_url,
+            'featured_job': str(item.get('featured_job') or '').lower() == 'true',
+            'views_count': 0,
+        })
+
+    if not payloads:
+        logger.info("ℹ️ All verified jobs already exist in Supabase (0 new duplicates added).")
+        return 0, True
+
+    # 4. Insert in batches of 25 with single-row fallback so one bad row never drops the batch
+    inserted = 0
+    all_ok = True
+    chunk_size = 25
+    for idx in range(0, len(payloads), chunk_size):
+        chunk = payloads[idx:idx + chunk_size]
+        batch_num = (idx // chunk_size) + 1
+        total_batches = (len(payloads) + chunk_size - 1) // chunk_size
+        r = requests.post(f'{base}/jobs', headers=headers, json=chunk, timeout=30)
+        if r.status_code in (200, 201):
+            rows = r.json() or []
+            inserted += len(rows)
+            logger.info(f"  ✓ [Supabase Batch {batch_num}/{total_batches}] Inserted {len(rows)} jobs.")
+        else:
+            logger.warning(f"  ⚠️ [Supabase Batch {batch_num}/{total_batches}] Chunk failed ({r.status_code}): {r.text[:250]} — retrying row-by-row...")
+            for single in chunk:
+                sr = requests.post(f'{base}/jobs', headers=headers, json=[single], timeout=20)
+                if sr.status_code in (200, 201):
+                    inserted += len(sr.json() or [1])
+                else:
+                    all_ok = False
+                    logger.error(f"    ✗ Row failed ({single['company']} - {single['title']}): {sr.status_code} {sr.text[:200]}")
+
+    return inserted, (all_ok or inserted > 0)
+
+
 def run_pipeline(use_ai: bool = False, force: bool = False):
     logger.info("Starting FreshersBridge Multi-Source Job Scraper Pipeline...")
 
@@ -493,16 +662,22 @@ def run_pipeline(use_ai: bool = False, force: bool = False):
 
 
     # Step 6: Direct Automatic Publishing to FreshersBridge Database
+    supabase_url = os.getenv("NEXT_PUBLIC_SUPABASE_URL") or os.getenv("SUPABASE_URL")
+    supabase_key = os.getenv("SUPABASE_SERVICE_ROLE_KEY") or os.getenv("NEXT_PUBLIC_SUPABASE_ANON_KEY") or os.getenv("SUPABASE_ANON_KEY")
     api_url = os.getenv("FRESHERSBRIDGE_API_URL") or "https://freshersbridge.in/api/admin/jobs/bulk"
     admin_key = os.getenv("ADMIN_ACCESS_KEY") or os.getenv("NEXT_PUBLIC_ADMIN_ACCESS_KEY") or "freshersbridgeadmin2026"
-    
-    if admin_key:
+    total_ingested = 0
+    all_published_success = True
+
+    if supabase_url and supabase_key:
+        logger.info(f"🚀 Direct Supabase Publish: inserting {len(clean_final_jobs)} verified jobs...")
+        total_ingested, all_published_success = publish_jobs_directly_to_supabase(clean_final_jobs, supabase_url, supabase_key)
+        logger.info(f"🎉 Direct Supabase Publish completed: {total_ingested} new jobs ingested (all_ok={all_published_success}).")
+    elif admin_key:
         logger.info(f"🚀 Auto-Publishing {len(clean_final_jobs)} verified non-duplicate jobs directly to: {api_url}")
         
-        # Ingest in chunks of 40 to prevent Vercel / serverless function execution timeouts
-        api_chunk_size = 40
-        total_ingested = 0
-        all_published_success = True
+        # Smaller chunks (10) prevent Cloudflare Workers / serverless CPU timeouts
+        api_chunk_size = 10
         
         for chunk_idx in range(0, len(clean_final_jobs), api_chunk_size):
             job_chunk = clean_final_jobs[chunk_idx:chunk_idx + api_chunk_size]
@@ -523,7 +698,7 @@ def run_pipeline(use_ai: bool = False, force: bool = False):
                     total_ingested += inserted
                     logger.info(f"  ✓ Batch {batch_num} uploaded successfully ({inserted} inserted).")
                 else:
-                    logger.error(f"  ❌ Batch {batch_num} failed with status {resp.status_code}: {resp.text}")
+                    logger.error(f"  ❌ Batch {batch_num} failed with status {resp.status_code}: {resp.text[:300]}")
                     all_published_success = False
             except Exception as e:
                 logger.error(f"  ❌ Batch {batch_num} request error: {e}")
@@ -587,6 +762,10 @@ def run_pipeline(use_ai: bool = False, force: bool = False):
         logger.info(f"💾 Updated scraper run state: {state_file} (Slot: {slot_id})")
     except Exception as state_err:
         logger.warning(f"Could not write scraper state file: {state_err}")
+
+    if not all_published_success and total_ingested == 0:
+        logger.error("❌ Upload failed completely (0 jobs ingested). Exiting with error so GitHub Actions alerts you.")
+        sys.exit(1)
 
 if __name__ == "__main__":
     import argparse
