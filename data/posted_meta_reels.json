@@ -3589,5 +3589,24 @@
       },
       "timestamp": "2026-12-27T07:56:46.952885+00:00"
     }
+  },
+  {
+    "id": 190,
+    "video_file": "qualcomm_20261227_meta_reel.mp4",
+    "results": {
+      "instagram": {
+        "status": "failed",
+        "media_id": null,
+        "comment_id": null,
+        "url": null
+      },
+      "facebook": {
+        "status": "failed",
+        "video_id": null,
+        "comment_id": null,
+        "url": null
+      },
+      "timestamp": "2026-12-27T13:56:30.046212+00:00"
+    }
   }
 ]
