@@ -3608,5 +3608,24 @@
       },
       "timestamp": "2026-12-27T13:56:30.046212+00:00"
     }
+  },
+  {
+    "id": 191,
+    "video_file": "magnainternational_20261228_meta_reel.mp4",
+    "results": {
+      "instagram": {
+        "status": "failed",
+        "media_id": null,
+        "comment_id": null,
+        "url": null
+      },
+      "facebook": {
+        "status": "failed",
+        "video_id": null,
+        "comment_id": null,
+        "url": null
+      },
+      "timestamp": "2026-12-28T02:56:15.791014+00:00"
+    }
   }
 ]
