@@ -5582,5 +5582,34 @@
     },
     "privacy": "public",
     "posted_at": "2026-12-28T07:57:23.147430+00:00"
+  },
+  {
+    "id": 204,
+    "company": "AeroAegis",
+    "title": "Python Developer",
+    "slug": "python-developer-aeroaegis",
+    "salary": "Not Disclosed / As per Industry Standards",
+    "location": "Bangalore, Karnataka, India",
+    "apply_url": "https://www.linkedin.com/jobs/view/4505559176",
+    "freshersbridge_url": "https://freshersbridge.in/jobs/python-developer-aeroaegis",
+    "youtube_video_id": "H3vv8rj_RrE",
+    "shorts_url": "https://www.youtube.com/shorts/H3vv8rj_RrE",
+    "meta_results": {
+      "instagram": {
+        "status": "failed",
+        "media_id": null,
+        "comment_id": null,
+        "url": null
+      },
+      "facebook": {
+        "status": "failed",
+        "video_id": null,
+        "comment_id": null,
+        "url": null
+      },
+      "timestamp": "2026-12-28T13:56:25.611995+00:00"
+    },
+    "privacy": "public",
+    "posted_at": "2026-12-28T13:56:55.910212+00:00"
   }
 ]

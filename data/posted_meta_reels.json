@@ -3646,5 +3646,24 @@
       },
       "timestamp": "2026-12-28T07:56:51.177677+00:00"
     }
+  },
+  {
+    "id": 193,
+    "video_file": "aeroaegis_20261228_meta_reel.mp4",
+    "results": {
+      "instagram": {
+        "status": "failed",
+        "media_id": null,
+        "comment_id": null,
+        "url": null
+      },
+      "facebook": {
+        "status": "failed",
+        "video_id": null,
+        "comment_id": null,
+        "url": null
+      },
+      "timestamp": "2026-12-28T13:56:25.611995+00:00"
+    }
   }
 ]
