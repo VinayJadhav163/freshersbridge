@@ -3627,5 +3627,24 @@
       },
       "timestamp": "2026-12-28T02:56:15.791014+00:00"
     }
+  },
+  {
+    "id": 192,
+    "video_file": "realjobsconsultingservices_20261228_meta_reel.mp4",
+    "results": {
+      "instagram": {
+        "status": "failed",
+        "media_id": null,
+        "comment_id": null,
+        "url": null
+      },
+      "facebook": {
+        "status": "failed",
+        "video_id": null,
+        "comment_id": null,
+        "url": null
+      },
+      "timestamp": "2026-12-28T07:56:51.177677+00:00"
+    }
   }
 ]
