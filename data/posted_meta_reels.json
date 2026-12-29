@@ -3665,5 +3665,24 @@
       },
       "timestamp": "2026-12-28T13:56:25.611995+00:00"
     }
+  },
+  {
+    "id": 194,
+    "video_file": "franklintempleton_20261229_meta_reel.mp4",
+    "results": {
+      "instagram": {
+        "status": "failed",
+        "media_id": null,
+        "comment_id": null,
+        "url": null
+      },
+      "facebook": {
+        "status": "failed",
+        "video_id": null,
+        "comment_id": null,
+        "url": null
+      },
+      "timestamp": "2026-12-29T02:56:33.740309+00:00"
+    }
   }
 ]
