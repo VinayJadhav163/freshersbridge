@@ -5669,5 +5669,34 @@
     },
     "privacy": "public",
     "posted_at": "2026-12-29T07:56:50.706880+00:00"
+  },
+  {
+    "id": 207,
+    "company": "Tech Mahindra",
+    "title": "Software Engineer",
+    "slug": "software-engineer-tech-mahindra",
+    "salary": "Not Disclosed / As per Industry Standards",
+    "location": "Bangalore, Karnataka, India",
+    "apply_url": "https://www.linkedin.com/jobs/view/4505057893",
+    "freshersbridge_url": "https://freshersbridge.in/jobs/software-engineer-tech-mahindra",
+    "youtube_video_id": "bvw9EJKwOto",
+    "shorts_url": "https://www.youtube.com/shorts/bvw9EJKwOto",
+    "meta_results": {
+      "instagram": {
+        "status": "failed",
+        "media_id": null,
+        "comment_id": null,
+        "url": null
+      },
+      "facebook": {
+        "status": "failed",
+        "video_id": null,
+        "comment_id": null,
+        "url": null
+      },
+      "timestamp": "2026-12-29T13:56:42.399270+00:00"
+    },
+    "privacy": "public",
+    "posted_at": "2026-12-29T13:57:12.326011+00:00"
   }
 ]
