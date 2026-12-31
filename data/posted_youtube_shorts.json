@@ -5814,5 +5814,34 @@
     },
     "privacy": "public",
     "posted_at": "2026-12-31T02:56:41.330716+00:00"
+  },
+  {
+    "id": 212,
+    "company": "Microsoft",
+    "title": "Software Engineer",
+    "slug": "software-engineer-microsoft",
+    "salary": "Not Disclosed / As per Industry Standards",
+    "location": "Hyderabad, Telangana, India",
+    "apply_url": "https://www.linkedin.com/jobs/view/4507376935",
+    "freshersbridge_url": "https://freshersbridge.in/jobs/software-engineer-microsoft",
+    "youtube_video_id": "NbSP4h6Cj6k",
+    "shorts_url": "https://www.youtube.com/shorts/NbSP4h6Cj6k",
+    "meta_results": {
+      "instagram": {
+        "status": "failed",
+        "media_id": null,
+        "comment_id": null,
+        "url": null
+      },
+      "facebook": {
+        "status": "failed",
+        "video_id": null,
+        "comment_id": null,
+        "url": null
+      },
+      "timestamp": "2026-12-31T07:56:46.293829+00:00"
+    },
+    "privacy": "public",
+    "posted_at": "2026-12-31T07:57:15.007948+00:00"
   }
 ]
