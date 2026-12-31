@@ -5843,5 +5843,34 @@
     },
     "privacy": "public",
     "posted_at": "2026-12-31T07:57:15.007948+00:00"
+  },
+  {
+    "id": 213,
+    "company": "Amazon",
+    "title": "Software Development Engineer I",
+    "slug": "software-development-engineer-i-amazon",
+    "salary": "Not Disclosed / As per Industry Standards",
+    "location": "Hyderabad, Telangana, India",
+    "apply_url": "https://www.linkedin.com/jobs/view/4480108672",
+    "freshersbridge_url": "https://freshersbridge.in/jobs/software-development-engineer-i-amazon",
+    "youtube_video_id": "ZQpUq0OFGu0",
+    "shorts_url": "https://www.youtube.com/shorts/ZQpUq0OFGu0",
+    "meta_results": {
+      "instagram": {
+        "status": "failed",
+        "media_id": null,
+        "comment_id": null,
+        "url": null
+      },
+      "facebook": {
+        "status": "failed",
+        "video_id": null,
+        "comment_id": null,
+        "url": null
+      },
+      "timestamp": "2026-12-31T13:56:24.445354+00:00"
+    },
+    "privacy": "public",
+    "posted_at": "2026-12-31T13:56:54.400660+00:00"
   }
 ]
