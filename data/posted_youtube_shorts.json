@@ -5872,5 +5872,34 @@
     },
     "privacy": "public",
     "posted_at": "2026-12-31T13:56:54.400660+00:00"
+  },
+  {
+    "id": 214,
+    "company": "Infosys",
+    "title": "Python full stack Developer",
+    "slug": "python-full-stack-developer-infosys",
+    "salary": "Not Disclosed / As per Industry Standards",
+    "location": "Bangalore, Karnataka, India",
+    "apply_url": "https://www.linkedin.com/jobs/view/4506745770",
+    "freshersbridge_url": "https://freshersbridge.in/jobs/python-full-stack-developer-infosys",
+    "youtube_video_id": "5dJh7J-GmWA",
+    "shorts_url": "https://www.youtube.com/shorts/5dJh7J-GmWA",
+    "meta_results": {
+      "instagram": {
+        "status": "failed",
+        "media_id": null,
+        "comment_id": null,
+        "url": null
+      },
+      "facebook": {
+        "status": "failed",
+        "video_id": null,
+        "comment_id": null,
+        "url": null
+      },
+      "timestamp": "2027-01-01T02:56:26.628856+00:00"
+    },
+    "privacy": "public",
+    "posted_at": "2027-01-01T02:56:56.935099+00:00"
   }
 ]
