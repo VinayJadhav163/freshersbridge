@@ -3874,5 +3874,24 @@
       },
       "timestamp": "2027-01-01T07:56:21.049003+00:00"
     }
+  },
+  {
+    "id": 205,
+    "video_file": "sanofi_20270101_meta_reel.mp4",
+    "results": {
+      "instagram": {
+        "status": "failed",
+        "media_id": null,
+        "comment_id": null,
+        "url": null
+      },
+      "facebook": {
+        "status": "failed",
+        "video_id": null,
+        "comment_id": null,
+        "url": null
+      },
+      "timestamp": "2027-01-01T13:56:20.022565+00:00"
+    }
   }
 ]
