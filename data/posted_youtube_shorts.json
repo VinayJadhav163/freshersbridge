@@ -6017,5 +6017,34 @@
     },
     "privacy": "public",
     "posted_at": "2027-01-02T08:00:38.199910+00:00"
+  },
+  {
+    "id": 219,
+    "company": "Unipart",
+    "title": "Python Developer with Odoo framework",
+    "slug": "python-developer-with-odoo-framework-unipart",
+    "salary": "₹15 - 18 LPA",
+    "location": "Pune, Maharashtra, India",
+    "apply_url": "https://www.linkedin.com/jobs/view/4507153168",
+    "freshersbridge_url": "https://freshersbridge.in/jobs/python-developer-with-odoo-framework-unipart",
+    "youtube_video_id": "QSOp6Xap5XQ",
+    "shorts_url": "https://www.youtube.com/shorts/QSOp6Xap5XQ",
+    "meta_results": {
+      "instagram": {
+        "status": "failed",
+        "media_id": null,
+        "comment_id": null,
+        "url": null
+      },
+      "facebook": {
+        "status": "failed",
+        "video_id": null,
+        "comment_id": null,
+        "url": null
+      },
+      "timestamp": "2027-01-02T13:56:20.080840+00:00"
+    },
+    "privacy": "public",
+    "posted_at": "2027-01-02T13:56:49.235404+00:00"
   }
 ]
